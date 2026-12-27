@@ -1,0 +1,962 @@
+{
+  "name": "FindMyBest.cards Indian Credit Card & UPI MCC Reference",
+  "updatedOn": "2026-12-11",
+  "attributionUrl": "https://findmybest.cards/mcc-checker/",
+  "license": "CC BY 4.0 (attribution to FindMyBest.cards)",
+  "disclaimer": "Indicative merchant category codes following ISO 18245 / Visa Merchant Data Standards Manual references. Reward eligibility, caps and surcharges depend on issuer terms and settlement routing.",
+  "count": 119,
+  "codes": [
+    {
+      "code": "0742",
+      "name": "Veterinary services",
+      "bucket": "Professional services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "veterinary pet animal"
+    },
+    {
+      "code": "0780",
+      "name": "Landscaping and horticultural services",
+      "bucket": "Home services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "garden landscaping horticulture"
+    },
+    {
+      "code": "1520",
+      "name": "General contractors",
+      "bucket": "Home services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "contractor construction home"
+    },
+    {
+      "code": "1711",
+      "name": "Heating, plumbing and air-conditioning contractors",
+      "bucket": "Home services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "plumbing heating air conditioning repair"
+    },
+    {
+      "code": "1731",
+      "name": "Electrical contractors",
+      "bucket": "Home services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "electrician electrical"
+    },
+    {
+      "code": "1799",
+      "name": "Special trade contractors",
+      "bucket": "Home services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "contractor repair trade"
+    },
+    {
+      "code": "2741",
+      "name": "Miscellaneous publishing and printing",
+      "bucket": "Business services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "printing publishing"
+    },
+    {
+      "code": "3000",
+      "name": "United Airlines",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel united"
+    },
+    {
+      "code": "3005",
+      "name": "British Airways",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel british airways"
+    },
+    {
+      "code": "3007",
+      "name": "Air France",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel air france"
+    },
+    {
+      "code": "3011",
+      "name": "Aeroflot",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel aeroflot"
+    },
+    {
+      "code": "3025",
+      "name": "Emirates",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel emirates"
+    },
+    {
+      "code": "3030",
+      "name": "Lufthansa",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel lufthansa"
+    },
+    {
+      "code": "3058",
+      "name": "Delta Air Lines",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel delta"
+    },
+    {
+      "code": "3066",
+      "name": "Southwest Airlines",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel southwest"
+    },
+    {
+      "code": "3075",
+      "name": "Singapore Airlines",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel singapore"
+    },
+    {
+      "code": "3090",
+      "name": "Uni Airways Corporation",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel uni airways"
+    },
+    {
+      "code": "3102",
+      "name": "Iberia",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel iberia"
+    },
+    {
+      "code": "3136",
+      "name": "Qatar Airways",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel qatar"
+    },
+    {
+      "code": "3351",
+      "name": "Car rental agencies",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "car rental taxi hire"
+    },
+    {
+      "code": "3501",
+      "name": "Hotels and lodging",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "hotel lodging stay"
+    },
+    {
+      "code": "3998",
+      "name": "Tour operators",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "tour operator travel holiday"
+    },
+    {
+      "code": "4111",
+      "name": "Local and suburban commuter passenger transport",
+      "bucket": "Transport",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "bus metro local transport commute"
+    },
+    {
+      "code": "4112",
+      "name": "Passenger railways",
+      "bucket": "Transport",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "railway train IRCTC rail"
+    },
+    {
+      "code": "4121",
+      "name": "Taxicabs and limousines",
+      "bucket": "Transport",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "taxi cab limousine ride"
+    },
+    {
+      "code": "4131",
+      "name": "Bus lines",
+      "bucket": "Transport",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "bus transport"
+    },
+    {
+      "code": "4214",
+      "name": "Motor freight carriers and trucking",
+      "bucket": "Transport",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "freight trucking logistics"
+    },
+    {
+      "code": "4411",
+      "name": "Cruise lines",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "cruise ship travel"
+    },
+    {
+      "code": "4511",
+      "name": "Airlines and Air Carriers (Not Elsewhere Classified)",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airline flight travel"
+    },
+    {
+      "code": "4582",
+      "name": "Airports and airport terminals",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "airport terminal travel"
+    },
+    {
+      "code": "4722",
+      "name": "Travel agencies and tour operators",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "travel agency booking tour IRCTC"
+    },
+    {
+      "code": "4784",
+      "name": "Tolls and bridge fees",
+      "bucket": "Transport",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "toll FASTag bridge transport"
+    },
+    {
+      "code": "4812",
+      "name": "Telecommunication equipment and telephone sales",
+      "bucket": "Telecom",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "telecom handset phone"
+    },
+    {
+      "code": "4814",
+      "name": "Telecommunication services",
+      "bucket": "Telecom",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "telecom mobile recharge broadband utility"
+    },
+    {
+      "code": "4816",
+      "name": "Computer network and information services",
+      "bucket": "Telecom",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "internet broadband data"
+    },
+    {
+      "code": "4899",
+      "name": "Cable, satellite and other pay television",
+      "bucket": "Telecom",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "cable television streaming"
+    },
+    {
+      "code": "4900",
+      "name": "Utilities: electricity, gas, water and sanitation",
+      "bucket": "Utilities",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "utility electricity water gas bill"
+    },
+    {
+      "code": "5013",
+      "name": "Motor vehicle supplies and new parts",
+      "bucket": "Automotive",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "vehicle motor parts"
+    },
+    {
+      "code": "5172",
+      "name": "Petroleum and petroleum products",
+      "bucket": "Fuel",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "fuel petroleum oil diesel"
+    },
+    {
+      "code": "5045",
+      "name": "Computers, peripherals and software",
+      "bucket": "Electronics",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "computer laptop software electronics"
+    },
+    {
+      "code": "5065",
+      "name": "Electrical parts and equipment",
+      "bucket": "Electronics",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "electrical equipment electronics"
+    },
+    {
+      "code": "5072",
+      "name": "Hardware, equipment and supplies",
+      "bucket": "Home improvement",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "hardware tools supplies"
+    },
+    {
+      "code": "5111",
+      "name": "Stationery, office supplies and printing",
+      "bucket": "Business services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "stationery office supplies"
+    },
+    {
+      "code": "5200",
+      "name": "Home supply warehouse stores",
+      "bucket": "Home improvement",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "home improvement supplies"
+    },
+    {
+      "code": "5211",
+      "name": "Building materials and lumber stores",
+      "bucket": "Home improvement",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "building material lumber construction"
+    },
+    {
+      "code": "5231",
+      "name": "Glass, paint and wallpaper stores",
+      "bucket": "Home improvement",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "paint glass wallpaper"
+    },
+    {
+      "code": "5251",
+      "name": "Hardware stores",
+      "bucket": "Home improvement",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "hardware tools"
+    },
+    {
+      "code": "5261",
+      "name": "Lawn and garden supply stores",
+      "bucket": "Home improvement",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "garden lawn plants"
+    },
+    {
+      "code": "5300",
+      "name": "Wholesale clubs",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "wholesale club retail"
+    },
+    {
+      "code": "5310",
+      "name": "Discount stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "discount store retail"
+    },
+    {
+      "code": "5311",
+      "name": "Department stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "department store shopping retail"
+    },
+    {
+      "code": "5331",
+      "name": "Variety stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "variety store retail"
+    },
+    {
+      "code": "5399",
+      "name": "Miscellaneous general merchandise stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "general merchandise retail"
+    },
+    {
+      "code": "5411",
+      "name": "Grocery stores and supermarkets",
+      "bucket": "Grocery",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "grocery supermarket groceries kirana"
+    },
+    {
+      "code": "5422",
+      "name": "Freezer and locker meat provisioners",
+      "bucket": "Grocery",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "meat butcher grocery"
+    },
+    {
+      "code": "5441",
+      "name": "Candy, nut and confectionery stores",
+      "bucket": "Grocery",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "candy sweets confectionery"
+    },
+    {
+      "code": "5451",
+      "name": "Dairy products stores",
+      "bucket": "Grocery",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "dairy milk grocery"
+    },
+    {
+      "code": "5462",
+      "name": "Bakeries",
+      "bucket": "Dining",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "bakery bread cake"
+    },
+    {
+      "code": "5499",
+      "name": "Miscellaneous food stores",
+      "bucket": "Grocery",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "food grocery kirana"
+    },
+    {
+      "code": "5511",
+      "name": "New and used automobile dealers",
+      "bucket": "Automotive",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "car dealer automobile"
+    },
+    {
+      "code": "5533",
+      "name": "Automotive parts and accessories stores",
+      "bucket": "Automotive",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "car parts accessories"
+    },
+    {
+      "code": "5541",
+      "name": "Service stations with fuel pumps",
+      "bucket": "Fuel",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "fuel petrol pump diesel gas"
+    },
+    {
+      "code": "5542",
+      "name": "Automated fuel dispensers",
+      "bucket": "Fuel",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "fuel petrol pump diesel automated"
+    },
+    {
+      "code": "5571",
+      "name": "Motorcycle dealers",
+      "bucket": "Automotive",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "motorcycle dealer bike"
+    },
+    {
+      "code": "5651",
+      "name": "Family clothing stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "clothing apparel fashion shopping"
+    },
+    {
+      "code": "5661",
+      "name": "Shoe stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "shoes footwear shopping"
+    },
+    {
+      "code": "5691",
+      "name": "Men's and women's clothing stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "clothing apparel fashion shopping"
+    },
+    {
+      "code": "5732",
+      "name": "Electronics stores",
+      "bucket": "Electronics",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "electronics computer mobile laptop"
+    },
+    {
+      "code": "5734",
+      "name": "Computer software stores",
+      "bucket": "Electronics",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "software computer electronics"
+    },
+    {
+      "code": "5735",
+      "name": "Record shops",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "music record shop"
+    },
+    {
+      "code": "5811",
+      "name": "Caterers",
+      "bucket": "Dining",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "catering food"
+    },
+    {
+      "code": "5812",
+      "name": "Eating places and restaurants",
+      "bucket": "Dining",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "restaurant dining food"
+    },
+    {
+      "code": "5813",
+      "name": "Bars, cocktail lounges and discotheques",
+      "bucket": "Dining",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "bar lounge nightlife"
+    },
+    {
+      "code": "5814",
+      "name": "Fast food restaurants",
+      "bucket": "Dining",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "fast food restaurant dining food delivery"
+    },
+    {
+      "code": "5912",
+      "name": "Drug stores and pharmacies",
+      "bucket": "Medical",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "pharmacy medicine chemist medical"
+    },
+    {
+      "code": "5921",
+      "name": "Package stores: beer, wine and liquor",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "liquor wine beer"
+    },
+    {
+      "code": "5983",
+      "name": "Fuel dealers: fuel oil, wood, coal and liquefied petroleum",
+      "bucket": "Fuel",
+      "risk": "surcharge",
+      "riskLabel": "Extra fee or surcharge may apply",
+      "keywords": "fuel oil petrol diesel gas"
+    },
+    {
+      "code": "5941",
+      "name": "Sporting goods stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "sports fitness equipment"
+    },
+    {
+      "code": "5942",
+      "name": "Book stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "bookstore books education"
+    },
+    {
+      "code": "5944",
+      "name": "Jewellery, watch and silverware stores",
+      "bucket": "Jewellery",
+      "risk": "watchout",
+      "riskLabel": "Extra fee or reward limit may apply",
+      "keywords": "jewellery jewelry gold silver"
+    },
+    {
+      "code": "5945",
+      "name": "Hobby, toy and game shops",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "toys games hobby"
+    },
+    {
+      "code": "5947",
+      "name": "Gift, card, novelty and souvenir shops",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "gift souvenirs"
+    },
+    {
+      "code": "5960",
+      "name": "Direct marketing: insurance services",
+      "bucket": "Insurance",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "insurance premium policy"
+    },
+    {
+      "code": "5964",
+      "name": "Direct marketing: catalogue merchants",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "catalogue online shopping"
+    },
+    {
+      "code": "5977",
+      "name": "Cosmetic stores",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "cosmetics beauty"
+    },
+    {
+      "code": "5993",
+      "name": "Cigar stores and stands",
+      "bucket": "Retail",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "cigar tobacco"
+    },
+    {
+      "code": "6010",
+      "name": "Financial institutions: manual cash disbursements",
+      "bucket": "Financial services",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "bank cash withdrawal"
+    },
+    {
+      "code": "6011",
+      "name": "Financial institutions: automated cash disbursements",
+      "bucket": "Financial services",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "ATM cash withdrawal"
+    },
+    {
+      "code": "6012",
+      "name": "Financial institutions: merchandise and services",
+      "bucket": "Financial services",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "bank financial services loan"
+    },
+    {
+      "code": "6051",
+      "name": "Non-financial institutions: foreign currency and money orders",
+      "bucket": "Quasi-cash",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "quasi cash currency forex money order"
+    },
+    {
+      "code": "6211",
+      "name": "Securities: brokers and dealers",
+      "bucket": "Financial services",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "broker stock securities investment"
+    },
+    {
+      "code": "6300",
+      "name": "Insurance sales, underwriting and premiums",
+      "bucket": "Insurance",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "insurance premium life health"
+    },
+    {
+      "code": "6513",
+      "name": "Real estate agents and managers: rentals",
+      "bucket": "Rent",
+      "risk": "watchout",
+      "riskLabel": "Extra fee or reward limit may apply",
+      "keywords": "rent landlord property real estate"
+    },
+    {
+      "code": "7011",
+      "name": "Hotels, motels and resorts",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "hotel lodging resort travel"
+    },
+    {
+      "code": "7032",
+      "name": "Sporting and recreational camps",
+      "bucket": "Travel",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "camp recreation"
+    },
+    {
+      "code": "7210",
+      "name": "Laundry, cleaning and garment services",
+      "bucket": "Personal services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "laundry cleaning"
+    },
+    {
+      "code": "7230",
+      "name": "Barber and beauty shops",
+      "bucket": "Personal services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "salon barber beauty"
+    },
+    {
+      "code": "7299",
+      "name": "Miscellaneous personal services",
+      "bucket": "Personal services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "personal services"
+    },
+    {
+      "code": "7311",
+      "name": "Advertising services",
+      "bucket": "Business services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "advertising marketing"
+    },
+    {
+      "code": "7399",
+      "name": "Business services not elsewhere classified",
+      "bucket": "Business services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "business services"
+    },
+    {
+      "code": "7523",
+      "name": "Parking lots and garages",
+      "bucket": "Transport",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "parking garage"
+    },
+    {
+      "code": "7538",
+      "name": "Automotive service shops",
+      "bucket": "Automotive",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "car service repair"
+    },
+    {
+      "code": "7542",
+      "name": "Car washes",
+      "bucket": "Automotive",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "car wash"
+    },
+    {
+      "code": "7800",
+      "name": "Government lottery services",
+      "bucket": "Government",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "lottery government"
+    },
+    {
+      "code": "8011",
+      "name": "Doctors and physicians",
+      "bucket": "Medical",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "doctor physician clinic medical"
+    },
+    {
+      "code": "8021",
+      "name": "Dentists and orthodontists",
+      "bucket": "Medical",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "dentist dental medical"
+    },
+    {
+      "code": "8062",
+      "name": "Hospitals",
+      "bucket": "Medical",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "hospital healthcare medical"
+    },
+    {
+      "code": "8099",
+      "name": "Medical services not elsewhere classified",
+      "bucket": "Medical",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "medical healthcare clinic"
+    },
+    {
+      "code": "8211",
+      "name": "Elementary and secondary schools",
+      "bucket": "Education",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "school tuition education"
+    },
+    {
+      "code": "8220",
+      "name": "Colleges, universities and professional schools",
+      "bucket": "Education",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "college university tuition education"
+    },
+    {
+      "code": "8241",
+      "name": "Correspondence schools",
+      "bucket": "Education",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "distance learning education"
+    },
+    {
+      "code": "8299",
+      "name": "Schools and educational services not elsewhere classified",
+      "bucket": "Education",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "education tuition coaching school"
+    },
+    {
+      "code": "8999",
+      "name": "Professional services not elsewhere classified",
+      "bucket": "Professional services",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "professional services"
+    },
+    {
+      "code": "9222",
+      "name": "Fines, penalties and forfeitures",
+      "bucket": "Government",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "fine penalty challan government"
+    },
+    {
+      "code": "9311",
+      "name": "Tax payments",
+      "bucket": "Government",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "tax GST income tax government"
+    },
+    {
+      "code": "9399",
+      "name": "Government services not elsewhere classified",
+      "bucket": "Government",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "government municipal services"
+    },
+    {
+      "code": "9402",
+      "name": "Postal services: government only",
+      "bucket": "Government",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "post office postal"
+    },
+    {
+      "code": "9405",
+      "name": "Intra-government purchases",
+      "bucket": "Government",
+      "risk": "standard",
+      "riskLabel": "Standard reward eligible*",
+      "keywords": "government payment"
+    },
+    {
+      "code": "6540",
+      "name": "Non-financial institution stored value card purchase/load",
+      "bucket": "Quasi-cash",
+      "risk": "excluded",
+      "riskLabel": "Commonly excluded from cashback / points",
+      "keywords": "wallet load prepaid wallet"
+    }
+  ]
+}
